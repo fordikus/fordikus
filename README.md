@@ -1,8 +1,8 @@
 <h1 align="center">👾 fordikus / developer</h1>
 
 <p align="center">
-  <img src="https://skillicons.dev" /><br><br>
-  <img src="https://skillicons.dev" />
+  <img src="https://skillicons&#46;dev/icons?i=cs,cpp,dotnet,powershell,py,js,ts,html,css" /><br><br>
+  <img src="https://skillicons&#46;dev/icons?i=git,github,linux,windows,visualstudio,vscode" />
 </p>
 
 <br>
