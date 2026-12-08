@@ -1,5 +1,4 @@
 name: Generate Pacman
-
 on:
   schedule:
     - cron: "0 0 * * *"
@@ -7,20 +6,20 @@ on:
   push:
     branches:
       - main
-
 jobs:
   generate:
     permissions:
       contents: write
     runs-on: ubuntu-latest
     timeout-minutes: 5
-
     steps:
-      - name: Generate pacman-contribution-graph.svg
-        uses: abozanona/pacman-contribution-graph@main
+      - name: Generate Pac-Man SVG
+        uses: pencilrebel/pacman-contribution-graph@main
         with:
           github_user_name: ${{ github.repository_owner }}
-
+          outputs: |
+            dist/pacman.svg
+            dist/pacman-dark.svg?palette=github-dark
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
